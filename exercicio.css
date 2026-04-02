@@ -1,0 +1,20 @@
+.box {
+    width: 300px;
+    height: 200px;
+    padding: 10px;
+    border: 13px solid white;
+    margin: 50px;
+    background-color: white;
+    box-shadow: 1px 1px 1px 1px;
+    border-radius: 50px;
+    }
+
+.butao {
+    color: white;
+    background-color: green;
+    border: 0;
+    border-radius: 4px;
+    width: 200px;
+    height: 30px;
+}
+
